@@ -102,10 +102,14 @@ SantalEra is a growing world of strange tales and clashing legions. Version 1.0.
 
 Linux 或 macOS 可用 `sh ./gradlew build` 等对应命令。开发服务端使用 `runServer`，首次运行请阅读并按自己的决定处理 EULA。产物为 `build/libs/SantalEra-1.0.0.jar`。游戏测试单独通过 `runGameTestServer` 运行。资源已包含在 `src/main/resources`，正常构建无需重跑美术脚本。根目录的历史资源脚本可能覆盖手工调整，请只在副本中运行并比对差异。
 
-## 制作团队
+## 作者与致谢
 
-- 模组总设计师 / 玩法策划　`@_杨枝不甘露_`
-- 技术负责 / 代码实现　`@嗜睡大王爱困觉`
-- 数值平衡 / 战斗测试　`@aabbuuss`
+- **作者 / 总设计师 / 玩法策划**：杨枝不甘露
+  - GitHub：`yangzhibuganlu`
+  - Bilibili：`_杨枝不甘露_`
+
+**特别致谢：**
+- 嗜睡大王爱困觉：特别赞助
+- aabbuuss：测试版体验与反馈
 
 All Rights Reserved. 本项目为非官方 Minecraft 模组，与 Mojang 或 Microsoft 无隶属关系。
