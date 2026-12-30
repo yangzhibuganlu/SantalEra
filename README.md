@@ -8,6 +8,28 @@
 
 SantalEra is a growing world of strange tales and clashing legions. Version 1.0.0 opens with two undead factions, roaming patrols, fourteen army formations, new equipment and a personal field guide. Defeat a banner carrier, drink the bottle and prepare for a PvE encounter. Install the same mod JAR on both client and server. The interface and field notes are primarily in Simplified Chinese.
 
+## 展示 · Gallery
+
+![亡灵综合军 · 阵型展示](docs/images/undead-host-formation.png)
+
+*Undead Host — Formation Showcase｜亡灵综合军阵型展示*
+
+![骷髅火绳枪兵 · 图鉴](docs/images/bestiary-matchlock-gunner.png)
+
+*Sandalwood Bestiary — Matchlock Gunner｜图鉴：骷髅火绳枪兵*
+
+![骷髅陷阵营 · 图鉴](docs/images/bestiary-lancebreakers.png)
+
+*Sandalwood Bestiary — Lancebreakers｜图鉴：骷髅陷阵营*
+
+![亡灵综合军 · 图鉴](docs/images/bestiary-undead-host.png)
+
+*Sandalwood Bestiary — Undead Host｜图鉴：亡灵综合军*
+
+![创造模式物品栏 · SantalEra](docs/images/creative-inventory.png)
+
+*Creative Inventory — SantalEra｜创造模式物品栏*
+
 ## 名字的来处
 
 “檀香”是我从小就喜欢的一个词。远在这款模组出现之前，我就曾天马行空地构想过一个国号为“檀”的架空王朝，想象那个时代里发生的各种神奇故事与军团碰撞。檀香纪元，便是那个想象中的时代在方块世界里的延续。它不是一段已经写完的战役，而是一个会随着新种族、新军团、新结构与新故事不断展开的纪元。
