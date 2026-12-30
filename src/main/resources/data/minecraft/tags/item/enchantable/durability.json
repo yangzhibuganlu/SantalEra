@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "santalera:bone_matchlock",
+    "santalera:greatshield",
+    "santalera:zombie_shield",
+    "santalera:bone_longbow",
+    "santalera:crossbow"
+  ]
+}

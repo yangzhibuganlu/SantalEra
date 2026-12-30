@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "santalera:block/verdigris_bricks",
+    "side": "santalera:block/verdigris_bricks",
+    "top": "santalera:block/verdigris_bricks"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "santalera:abomination",
+    "santalera:axeman",
+    "santalera:shield_bearer",
+    "santalera:remnant",
+    "santalera:bulwark",
+    "santalera:crossbowman",
+    "santalera:bone_infantry",
+    "santalera:longbowman",
+    "santalera:matchlock_gunner",
+    "santalera:bone_knight",
+    "santalera:war_steed"
+  ]
+}

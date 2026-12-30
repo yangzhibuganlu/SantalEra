@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.santalera.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LegionTrackingMixin", "SolarMixin", "WildMixin",
+    "IgnitionMixin", "InventoryMixin",
+    "ArrowMixin",
+    "WearMixin", "GunnerArmorMixin"
+  ],
+  "client": ["DrawPoseMixin", "RamPoseMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

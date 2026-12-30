@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "santalera:block/wall_standard_12_0",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "santalera:block/wall_standard_12_0",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "santalera:block/wall_standard_12_0",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "santalera:block/wall_standard_12_0",
+      "y": 270
+    }
+  }
+}

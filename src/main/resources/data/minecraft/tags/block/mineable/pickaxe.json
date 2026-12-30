@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "santalera:verdigris_bricks",
+    "santalera:verdigris_brick_stairs",
+    "santalera:verdigris_brick_slab",
+    "santalera:verdigris_brick_wall"
+  ]
+}

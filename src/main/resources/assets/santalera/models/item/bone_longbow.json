@@ -1,0 +1,103 @@
+{
+  "display": {
+    "gui": {
+      "rotation": [
+        0,
+        0,
+        -90
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        -80,
+        260,
+        -40
+      ],
+      "translation": [
+        -1,
+        -2,
+        3
+      ],
+      "scale": [
+        1.82,
+        1.82,
+        1.82
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -80,
+        -280,
+        40
+      ],
+      "translation": [
+        -1,
+        -2,
+        3
+      ],
+      "scale": [
+        1.82,
+        1.82,
+        1.82
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        3.2,
+        1.13
+      ],
+      "scale": [
+        0.88,
+        0.88,
+        0.88
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        3.2,
+        1.13
+      ],
+      "scale": [
+        0.88,
+        0.88,
+        0.88
+      ]
+    }
+  },
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "santalera:item/bone_longbow"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "santalera:draw": 0.001
+      },
+      "model": "santalera:item/bone_longbow_1"
+    },
+    {
+      "predicate": {
+        "santalera:draw": 0.55
+      },
+      "model": "santalera:item/bone_longbow_2"
+    },
+    {
+      "predicate": {
+        "santalera:draw": 0.9
+      },
+      "model": "santalera:item/bone_longbow_3"
+    }
+  ]
+}

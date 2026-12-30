@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": {
+      "model": "santalera:block/verdigris_bricks",
+      "uvlock": true
+    }
+  }
+}

@@ -1,0 +1,28 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+version = '1.0.0'
+base.archivesName = 'SantalEra'
+group = 'dev.santalera'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.named('jar') {
+    exclude 'dev/santalera/IvoryTests*.class', 'dev/santalera/BoneTests*.class', 'dev/santalera/Smoke*.class', 'dev/santalera/LegionTests*.class', 'data/santalera/structure/field.nbt'
+}
+// Only omit the distribution set. Old starts, templates, tags and spawn modifiers remain registered.
+tasks.named('processResources') {
+    exclude 'data/santalera/worldgen/structure_set/homelands.json'
+}
+neoForge {
+    version = '21.1.200'
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'santalera'
+        }
+    }
+    mods { santalera { sourceSet sourceSets.main } }
+}

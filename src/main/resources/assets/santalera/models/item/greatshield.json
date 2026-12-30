@@ -1,0 +1,102 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "santalera:item/greatshield"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        20,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        1
+      ],
+      "scale": [
+        1.14,
+        1.55,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -22,
+        0
+      ],
+      "translation": [
+        1,
+        -2,
+        -3
+      ],
+      "scale": [
+        0.95,
+        1.15,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        20,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        1
+      ],
+      "scale": [
+        1.14,
+        1.55,
+        1
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        -22,
+        0
+      ],
+      "translation": [
+        1,
+        -2,
+        -3
+      ],
+      "scale": [
+        0.95,
+        1.15,
+        1
+      ]
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "minecraft:custom_model_data": 1
+      },
+      "model": "santalera:item/painted"
+    },
+    {
+      "predicate": {
+        "minecraft:custom_model_data": 2
+      },
+      "model": "santalera:item/painted_cracked"
+    },
+    {
+      "predicate": {
+        "minecraft:custom_model_data": 3
+      },
+      "model": "santalera:item/greatshield_folio"
+    },
+    {
+      "predicate": {
+        "santalera:braced": 1
+      },
+      "model": "santalera:item/braced"
+    }
+  ]
+}

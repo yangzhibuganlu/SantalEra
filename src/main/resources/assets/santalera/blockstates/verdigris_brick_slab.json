@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "type=top": {
+      "model": "santalera:block/verdigris_brick_slab_top",
+      "uvlock": true
+    },
+    "type=bottom": {
+      "model": "santalera:block/verdigris_brick_slab",
+      "uvlock": true
+    },
+    "type=double": {
+      "model": "santalera:block/verdigris_bricks",
+      "uvlock": true
+    }
+  }
+}

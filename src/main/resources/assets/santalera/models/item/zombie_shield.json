@@ -1,0 +1,97 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "santalera:item/zombie_shield"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        15,
+        65,
+        0
+      ],
+      "translation": [
+        0,
+        1,
+        -3
+      ],
+      "scale": [
+        0.95,
+        1.14,
+        1.8
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -30,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        -3
+      ],
+      "scale": [
+        0.92,
+        1.07,
+        1.6
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        15,
+        -65,
+        0
+      ],
+      "translation": [
+        0,
+        1,
+        -3
+      ],
+      "scale": [
+        0.95,
+        1.14,
+        1.8
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        -3
+      ],
+      "scale": [
+        0.92,
+        1.07,
+        1.6
+      ]
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "santalera:blocking": 1
+      },
+      "model": "santalera:item/zombie_shield_blocking"
+    },
+    {
+      "predicate": {
+        "santalera:grip": 1
+      },
+      "model": "santalera:item/zombie_shield_grip"
+    },
+    {
+      "predicate": {
+        "santalera:grip": 1,
+        "santalera:blocking": 1
+      },
+      "model": "santalera:item/zombie_shield_raised"
+    }
+  ]
+}

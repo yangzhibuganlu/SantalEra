@@ -1,0 +1,13 @@
+.gradle/
+.tools/
+build/
+run/
+out/
+.idea/
+*.iml
+
+release-*/
+release-*.zip
+历史/
+验收-*/
+*.log

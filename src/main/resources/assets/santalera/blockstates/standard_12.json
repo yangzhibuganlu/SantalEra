@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "rotation=0": {
+      "model": "santalera:block/standard_12_0",
+      "y": 0
+    },
+    "rotation=1": {
+      "model": "santalera:block/standard_12_1",
+      "y": 0
+    },
+    "rotation=2": {
+      "model": "santalera:block/standard_12_2",
+      "y": 0
+    },
+    "rotation=3": {
+      "model": "santalera:block/standard_12_3",
+      "y": 90
+    },
+    "rotation=4": {
+      "model": "santalera:block/standard_12_0",
+      "y": 90
+    },
+    "rotation=5": {
+      "model": "santalera:block/standard_12_1",
+      "y": 90
+    },
+    "rotation=6": {
+      "model": "santalera:block/standard_12_2",
+      "y": 90
+    },
+    "rotation=7": {
+      "model": "santalera:block/standard_12_3",
+      "y": 180
+    },
+    "rotation=8": {
+      "model": "santalera:block/standard_12_0",
+      "y": 180
+    },
+    "rotation=9": {
+      "model": "santalera:block/standard_12_1",
+      "y": 180
+    },
+    "rotation=10": {
+      "model": "santalera:block/standard_12_2",
+      "y": 180
+    },
+    "rotation=11": {
+      "model": "santalera:block/standard_12_3",
+      "y": 270
+    },
+    "rotation=12": {
+      "model": "santalera:block/standard_12_0",
+      "y": 270
+    },
+    "rotation=13": {
+      "model": "santalera:block/standard_12_1",
+      "y": 270
+    },
+    "rotation=14": {
+      "model": "santalera:block/standard_12_2",
+      "y": 270
+    },
+    "rotation=15": {
+      "model": "santalera:block/standard_12_3",
+      "y": 0
+    }
+  }
+}

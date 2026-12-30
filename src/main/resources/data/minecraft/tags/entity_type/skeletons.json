@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "santalera:bone_infantry",
+    "santalera:longbowman",
+    "santalera:matchlock_gunner",
+    "santalera:bone_knight"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "warning": {
+    "subtitle": "subtitles.santalera.warning",
+    "sounds": [
+      {
+        "name": "santalera:warning",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "abomination_bellow": {
+    "subtitle": "subtitles.santalera.abomination_bellow",
+    "sounds": [
+      {
+        "type": "event",
+        "name": "minecraft:entity.ravager.roar",
+        "weight": 3
+      },
+      {
+        "type": "event",
+        "name": "minecraft:entity.ravager.celebrate",
+        "pitch": 0.91
+      }
+    ]
+  }
+}

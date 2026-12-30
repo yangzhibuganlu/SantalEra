@@ -1,0 +1,88 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "minecraft:item/generated",
+    "textures": {
+      "layer0": "santalera:item/zombie_shield"
+    },
+    "display": {
+      "thirdperson_righthand": {
+        "rotation": [
+          0,
+          15,
+          0
+        ],
+        "translation": [
+          0,
+          1,
+          -3
+        ],
+        "scale": [
+          0.95,
+          1.14,
+          1.8
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          0,
+          -8,
+          0
+        ],
+        "translation": [
+          -3,
+          3,
+          -3
+        ],
+        "scale": [
+          0.92,
+          1.07,
+          1.6
+        ]
+      },
+      "thirdperson_lefthand": {
+        "rotation": [
+          0,
+          -15,
+          0
+        ],
+        "translation": [
+          0,
+          1,
+          -3
+        ],
+        "scale": [
+          0.95,
+          1.14,
+          1.8
+        ]
+      },
+      "firstperson_lefthand": {
+        "rotation": [
+          0,
+          8,
+          0
+        ],
+        "translation": [
+          3,
+          3,
+          -3
+        ],
+        "scale": [
+          0.92,
+          1.07,
+          1.6
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "santalera:item/zombie_shield"
+      }
+    }
+  },
+  "gui_light": "front"
+}

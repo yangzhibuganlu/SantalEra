@@ -1,0 +1,76 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "santalera:item/greatshield"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        62,
+        -30,
+        0
+      ],
+      "translation": [
+        -0.5,
+        6.7,
+        0.4
+      ],
+      "scale": [
+        1.24,
+        1.6,
+        2
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        -4,
+        -4,
+        -5
+      ],
+      "scale": [
+        1.12,
+        1.32,
+        1.6
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        62,
+        -30,
+        0
+      ],
+      "translation": [
+        -0.5,
+        6.7,
+        0.4
+      ],
+      "scale": [
+        1.24,
+        1.6,
+        2
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        -4,
+        -4,
+        -5
+      ],
+      "scale": [
+        1.12,
+        1.32,
+        1.6
+      ]
+    }
+  }
+}

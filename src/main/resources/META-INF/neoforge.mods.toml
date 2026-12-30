@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="santalera"
+version="1.0.0"
+displayName="SantalEra | 檀香纪元"
+authors="_杨枝不甘露_, 嗜睡大王爱困觉, aabbuuss"
+description='''听见号角时，先看脚下。军团的旧兵器，能救你一命。'''
+[[dependencies.santalera]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.200,21.2)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.santalera]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[mixins]]
+config="santalera.mixins.json"

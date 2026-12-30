@@ -1,0 +1,103 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "santalera:item/bone_matchlock"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        0,
+        0,
+        -90
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        -45,
+        90,
+        0
+      ],
+      "translation": [
+        0,
+        0.4,
+        -2.5
+      ],
+      "scale": [
+        1.24,
+        1.24,
+        1.6
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -35,
+        85,
+        0
+      ],
+      "translation": [
+        1,
+        2,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -45,
+        90,
+        0
+      ],
+      "translation": [
+        0,
+        0.4,
+        -2.5
+      ],
+      "scale": [
+        1.24,
+        1.24,
+        1.6
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -35,
+        85,
+        0
+      ],
+      "translation": [
+        1,
+        2,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1.65
+      ]
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "santalera:ram": 0.28
+      },
+      "model": "santalera:item/bone_matchlock_ram"
+    },
+    {
+      "predicate": {
+        "santalera:primed": 1
+      },
+      "model": "santalera:item/bone_matchlock_primed"
+    },
+    {
+      "predicate": {
+        "santalera:flash": 0.01
+      },
+      "model": "santalera:item/bone_matchlock_fire"
+    }
+  ]
+}

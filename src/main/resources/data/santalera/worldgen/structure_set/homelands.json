@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "santalera:zombie_village",
+      "weight": 5
+    },
+    {
+      "structure": "santalera:zombie_camp",
+      "weight": 4
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 21,
+    "separation": 9,
+    "salt": 63841921,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 4
+    }
+  }
+}
